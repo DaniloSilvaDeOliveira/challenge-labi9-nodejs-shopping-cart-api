@@ -32,8 +32,8 @@ A RESTful shopping cart API built with Node.js and TypeScript. Features role-bas
 **Requirements:** Node.js 18 or later
 
 ```bash
-git clone <repo-url>
-cd <repo-name>
+git clone https://github.com/DaniloSilvaDeOliveira/challenge-labi9-nodejs-shopping-cart-api
+cd challenge-labi9-nodejs-shopping-cart-api
 npm install
 cp .env.example .env
 npm run db:migrate
